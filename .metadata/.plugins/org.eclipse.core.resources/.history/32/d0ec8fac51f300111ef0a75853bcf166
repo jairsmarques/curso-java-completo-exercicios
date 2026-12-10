@@ -1,0 +1,13 @@
+/*
+ * Faça um programa para ler o valor do raio de um círculo, e depois mostrar o valor da área deste 
+ * círculo com quatro casas decimais.
+ */
+
+public class Exercicio02 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

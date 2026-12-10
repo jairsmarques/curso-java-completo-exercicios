@@ -1,0 +1,4 @@
+INDEX VERSION 1.134+C:\cursos-de-programação\curso-java-completo-exercicios\.metadata\.plugins\org.eclipse.jdt.core
+1865797976.index
+360118052.index
+96243136.index
